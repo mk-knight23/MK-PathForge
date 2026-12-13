@@ -1,3 +1,5 @@
+![MK-PathForge — project banner](assets/banner.svg)
+
 # MK PathForge
 
 **Technology Career & Learning Roadmap Platform**
