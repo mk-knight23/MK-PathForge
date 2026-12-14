@@ -55,4 +55,26 @@ MIT
 
 ---
 
-Built with care by **Qazi Musharof** — [Kazi Developer](https://www.mkazi.live)
+Built with care by **Kazi Musharraf** — [Kazi Musharraf](https://mkazi.live) — [AI engineering portfolio](https://devtools.mkazi.live)
+
+
+---
+
+Built by **Kazi Musharraf** — [mkazi.live](https://mkazi.live) · [AI engineering portfolio](https://devtools.mkazi.live) · [GitHub](https://github.com/mk-knight23)
+
+## Scripts
+
+| Script | Runs |
+|---|---|
+| `production` | npm run build && npm start |
+| `dev` | vite |
+| `build` | tsc -b && vite build |
+| `preview` | vite preview |
+| `lint` | eslint . |
+| `lint:fix` | eslint . --fix |
+| `format` | prettier --write . |
+| `format:check` | prettier --check . |
+| `type-check` | tsc --noEmit |
+| `test` | vitest run |
+| `test:coverage` | vitest run --coverage |
+| `test:ui` | vitest --ui |
